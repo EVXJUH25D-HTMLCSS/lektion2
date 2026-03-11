@@ -1,0 +1,131 @@
+body {
+  background-color: hsl(0, 0%, 80%);
+  font-family: Inter;
+}
+
+.card-link {
+  text-decoration: none;
+  color: black;
+}
+
+.card {
+  background-color: white;
+  padding: 1rem;
+  display: block;
+  margin-bottom: 1rem;
+  max-width: fit-content;
+  border-radius: 0.25rem;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.08),
+    0 1px 2px rgba(0, 0, 0, 0.06);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  transition: 0.3s;
+}
+
+.card > h3 {
+  margin: 0;
+}
+
+.card > .product-image-container > img {
+  width: 8rem;
+}
+
+.card > .product-brand {
+  color: hsl(0, 0%, 60%);
+  font-size: 0.6rem;
+}
+
+.card > .product-price {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.card > p {
+  color: hsl(0, 0%, 30%);
+  font-size: 0.85rem;
+}
+
+/*.card:hover img {
+  scale: 1.1;
+}*/
+
+.card:hover {
+  scale: 1.02;
+
+  border: 2px solid black;
+  transition: 0.3s;
+}
+
+.card:active {
+  background-color: hsl(0, 0%, 55%);
+}
+
+.card .product-price::after {
+  content: ".00kr";
+  font-size: 0.85rem;
+}
+
+#bad-button {
+  background-color: gray;
+  outline: none;
+  border: none;
+}
+
+#bad-button:hover {
+  background-color: gray;
+}
+
+#bad-button:active {
+  background-color: gray;
+}
+
+#position-example {
+  background-color: black;
+  margin-bottom: 5rem;
+}
+
+#position-example > span {
+  background-color: red;
+  position: relative;
+  left: 4rem;
+  top: 20px;
+}
+
+#modal-example {
+  position: fixed;
+  z-index: 1000;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+#modal-example div {
+  background-color: white;
+  padding: 2rem;
+}
+
+.diplay-inline-example {
+  display: inline;
+  background-color: blue;
+  width: 100rem;
+}
+
+.diplay-inline-block-example {
+  display: inline-block;
+  background-color: blue;
+  width: 100rem;
+  height: 5rem;
+}
+
+table tr:nth-child(even) {
+  background-color: gray;
+}
